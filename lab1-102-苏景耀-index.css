@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <title>苏景耀</title>
+    <link rel="stylesheet" href="lab1-102-苏景耀-styles.css">
+    <style>
+        a {
+            color: black;
+            text-decoration: none;
+        }
+        a:hover {
+            color: red;
+        }
+        a:active {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>苏景耀</h1>
+    <div class="intro">大家好，我是苏景耀</div>
+    <img src="https://www.w3schools.com/howto/img_avatar.png" style="width:50px;height:50px;">
+    <ul>
+        <li>喜欢编程，喜欢打篮球，喜欢读书</li>
+    </ul>
+    <a href="https://www.douyin.com/">抖音</a>
+</body>
+</html>

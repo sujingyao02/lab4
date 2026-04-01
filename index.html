@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f0f4f8;
+            padding: 30px;
+        }
+        /* 表格核心样式 */
+        table {
+            width: 90%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border: 2px solid #2c3e50;
+        }
+        /* 表格标题 */
+        caption {
+            font-size: 26px;
+            font-weight: bold;
+            color: #2c3e50;
+            padding: 15px 0;
+            margin-bottom: 10px;
+        }
+        /* 表头样式 */
+        th {
+            background-color: #e8f0fe;
+            color: #2c3e50;
+            font-weight: bold;
+            text-align: center;
+            padding: 12px;
+            border: 1px solid #bdc3c7;
+        }
+        /* 单元格样式 */
+        td {
+            padding: 12px 15px;
+            border: 1px solid #bdc3c7;
+            line-height: 1.6;
+        }
+        /* 第2-4行小标题图标（使用emoji替代外部图标，无需额外文件） */
+        .icon-title::before {
+            margin-right: 6px;
+            font-size: 16px;
+        }
+        .name::before { content: ""; }
+        .gender::before { content: ""; }
+        .age::before { content: ""; }
+        .hometown::before { content: ""; }
+        .phone::before { content: ""; }
+        .email::before { content: ""; }
+        .education::before { content: ""; }
+        .health::before { content: ""; }
+        .marry::before { content: ""; }
+        /* 照片单元格样式 */
+        .photo-cell {
+            text-align: center;
+            vertical-align: middle;
+        }
+        .photo-cell img {
+            width: 140px;
+            height: 180px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        /* 大段内容单元格样式 */
+        .content-cell {
+            min-height: 100px;
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>个人简历</caption>
+        <!-- 第1行：基础信息 + 照片（行合并rowspan=3） -->
+        <tr>
+            <th class="icon-title name">姓名</th>
+            <td>苏景耀</td>
+            <th class="icon-title gender">性别</th>
+            <td>男</td>
+            <th class="icon-title age">年龄</th>
+            <td>21</td>
+            <td rowspan="3" class="photo-cell">
+                <!-- 替换为你的真实照片路径，如本地图片直接放同目录，写文件名即可 -->
+                <img src="C:\Users\lenovo\Desktop\web作业\lab1-102-苏景耀\photo.jpg" alt="个人照片">
+            </td>
+        </tr>
+        <!-- 第2行：联系方式 -->
+        <tr>
+            <th class="icon-title hometown">籍贯</th>
+            <td>山东省泰安市岱岳区</td>
+            <th class="icon-title phone">联系电话</th>
+            <td>19953875580</td>
+            <th class="icon-title email">电子邮箱</th>
+            <td>3262067995@qq.com</td>
+        </tr>
+        <!-- 第3行：学历信息 -->
+        <tr>
+            <th class="icon-title education">学历</th>
+            <td>本科</td>
+            <th class="icon-title health">健康状况</th>
+            <td>良好</td>
+            <th class="icon-title marry">婚姻状况</th>
+            <td>未婚</td>
+        </tr>
+        <!-- 第4行：求职意向（列合并colspan=2） -->
+        <tr>
+            <th>求职意向</th>
+            <td colspan="2">前端开发工程师</td>
+            <th>专业</th>
+            <td>计算机科学与技术</td>
+            <th>毕业院校</th>
+            <td colspan="2">烟台理工学院</td>
+        </tr>
+        <!-- 第5行：技能证书（列合并colspan=6） -->
+        <tr>
+            <th>技能证书</th>
+            <td colspan="6">英语四级证书、计算机二级C语言证书、前端开发工程师认证、HTML5工程师认证</td>
+        </tr>
+        <!-- 第6行：个人特长与爱好（列合并colspan=6） -->
+        <tr>
+            <th>个人特长与爱好</th>
+            <td colspan="6">
+                熟练掌握HTML/CSS/JavaScript前端技术，熟悉Vue.js框架；
+                擅长网页布局与响应式设计，具备良好的代码规范；
+                爱好阅读技术书籍、跑步、摄影，具备较强的学习能力和团队协作能力。
+            </td>
+        </tr>
+        <!-- 第7行：项目经历（列合并colspan=6） -->
+        <tr>
+            <th>项目经历</th>
+            <td colspan="6" class="content-cell">
+                <p><strong>1. 校园官网重构项目（2025.03-2025.06）</strong></p >
+                <p>负责官网首页、新闻页、招生页的页面重构，使用HTML5+CSS3实现响应式布局，适配移动端与PC端；
+                优化页面加载速度，提升用户访问体验，项目上线后页面访问量提升30%。</p >
+                <br>
+                <p><strong>2. 个人博客系统开发（2025.07-2025.09）</strong></p >
+                <p>基于Vue.js+Node.js开发全栈个人博客，实现文章发布、分类管理、评论互动等功能；
+                完成前端页面设计与后端接口开发，部署到云服务器，具备完整的前后端交互能力。</p >
+            </td>
+        </tr>
+        <!-- 第8行：自我评价（≥200字，列合并colspan=6） -->
+        <tr>
+            <th>自我评价</th>
+            <td colspan="6" class="content-cell">
+                本人性格开朗、责任心强，具备良好的沟通能力和团队协作精神。在校期间系统学习了计算机专业核心课程，
+                扎实掌握了前端开发的基础技能，能够独立完成网页布局、交互效果实现与响应式适配。通过多个课程项目
+                和实战练习，积累了丰富的开发经验，对新技术保持高度热情，乐于学习和探索前沿技术。
+                <br><br>
+                工作中严谨细致，注重代码规范与用户体验，能够高效完成分配的任务，同时主动承担额外工作，
+                积极配合团队推进项目进度。具备较强的问题解决能力和抗压能力，能够快速适应新环境、新需求。
+                未来希望能在前端开发领域深耕，不断提升专业技能，为企业创造价值，同时实现个人职业成长。
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
